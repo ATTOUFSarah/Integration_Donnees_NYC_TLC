@@ -1,0 +1,632 @@
+[
+  {
+    "categorie": "yellow",
+    "mois": "2024-05",
+    "probleme_retire": "code_paiement_0",
+    "q1_courses": {
+      "brut": 3723833.0,
+      "sans": 3319167.0,
+      "ecart_pct": -10.867
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.429,
+      "sans": 26.693,
+      "ecart_pct": 0.999
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 7.913,
+      "sans": 8.845,
+      "ecart_pct": 11.778
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.317,
+      "sans": 12.983,
+      "ecart_pct": -2.508
+    },
+    "q5_dollars_par_mile": {
+      "brut": 10.118,
+      "sans": 10.256,
+      "ecart_pct": 1.364
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 55.552,
+      "sans": 55.18,
+      "ecart_pct": -0.67
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2024-05",
+    "probleme_retire": "total_negatif",
+    "q1_courses": {
+      "brut": 3723833.0,
+      "sans": 3674841.0,
+      "ecart_pct": -1.316
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.429,
+      "sans": 26.434,
+      "ecart_pct": 0.019
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 7.913,
+      "sans": 7.809,
+      "ecart_pct": -1.314
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.317,
+      "sans": 13.35,
+      "ecart_pct": 0.248
+    },
+    "q5_dollars_par_mile": {
+      "brut": 10.118,
+      "sans": 10.19,
+      "ecart_pct": 0.712
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 55.552,
+      "sans": 55.591,
+      "ecart_pct": 0.07
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2024-05",
+    "probleme_retire": "duree_nulle_ou_negative",
+    "q1_courses": {
+      "brut": 3723833.0,
+      "sans": 3722686.0,
+      "ecart_pct": -0.031
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.429,
+      "sans": 26.43,
+      "ecart_pct": 0.004
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 7.913,
+      "sans": 7.913,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.317,
+      "sans": 13.317,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 10.118,
+      "sans": 10.118,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 55.552,
+      "sans": 55.567,
+      "ecart_pct": 0.027
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2024-05",
+    "probleme_retire": "distance_nulle",
+    "q1_courses": {
+      "brut": 3723833.0,
+      "sans": 3674042.0,
+      "ecart_pct": -1.337
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.429,
+      "sans": 26.437,
+      "ecart_pct": 0.03
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 7.913,
+      "sans": 7.862,
+      "ecart_pct": -0.645
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.317,
+      "sans": 13.417,
+      "ecart_pct": 0.751
+    },
+    "q5_dollars_par_mile": {
+      "brut": 10.118,
+      "sans": 10.118,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 55.552,
+      "sans": 55.734,
+      "ecart_pct": 0.328
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2024-05",
+    "probleme_retire": "zones_264_265",
+    "q1_courses": {
+      "brut": 3723833.0,
+      "sans": 3685108.0,
+      "ecart_pct": -1.04
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.429,
+      "sans": 26.454,
+      "ecart_pct": 0.095
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 7.913,
+      "sans": 7.739,
+      "ecart_pct": -2.199
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.317,
+      "sans": 13.283,
+      "ecart_pct": -0.255
+    },
+    "q5_dollars_par_mile": {
+      "brut": 10.118,
+      "sans": 10.138,
+      "ecart_pct": 0.198
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 55.552,
+      "sans": 56.059,
+      "ecart_pct": 0.913
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2025-05",
+    "probleme_retire": "code_paiement_0",
+    "q1_courses": {
+      "brut": 4591845.0,
+      "sans": 3395669.0,
+      "ecart_pct": -26.05
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.413,
+      "sans": 27.236,
+      "ecart_pct": 3.116
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 6.996,
+      "sans": 9.426,
+      "ecart_pct": 34.734
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.917,
+      "sans": 12.733,
+      "ecart_pct": -8.508
+    },
+    "q5_dollars_par_mile": {
+      "brut": 9.715,
+      "sans": 10.587,
+      "ecart_pct": 8.976
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 54.352,
+      "sans": 55.255,
+      "ecart_pct": 1.661
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2025-05",
+    "probleme_retire": "total_negatif",
+    "q1_courses": {
+      "brut": 4591845.0,
+      "sans": 4479301.0,
+      "ecart_pct": -2.451
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.413,
+      "sans": 26.368,
+      "ecart_pct": -0.17
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 6.996,
+      "sans": 6.804,
+      "ecart_pct": -2.744
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.917,
+      "sans": 13.917,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 9.715,
+      "sans": 9.866,
+      "ecart_pct": 1.554
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 54.352,
+      "sans": 54.574,
+      "ecart_pct": 0.408
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2025-05",
+    "probleme_retire": "duree_nulle_ou_negative",
+    "q1_courses": {
+      "brut": 4591845.0,
+      "sans": 4527573.0,
+      "ecart_pct": -1.4
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.413,
+      "sans": 26.399,
+      "ecart_pct": -0.053
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 6.996,
+      "sans": 7.024,
+      "ecart_pct": 0.4
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.917,
+      "sans": 14.083,
+      "ecart_pct": 1.193
+    },
+    "q5_dollars_par_mile": {
+      "brut": 9.715,
+      "sans": 9.69,
+      "ecart_pct": -0.257
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 54.352,
+      "sans": 54.355,
+      "ecart_pct": 0.006
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2025-05",
+    "probleme_retire": "distance_nulle",
+    "q1_courses": {
+      "brut": 4591845.0,
+      "sans": 4450724.0,
+      "ecart_pct": -3.073
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.413,
+      "sans": 24.959,
+      "ecart_pct": -5.505
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 6.996,
+      "sans": 7.086,
+      "ecart_pct": 1.286
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.917,
+      "sans": 13.933,
+      "ecart_pct": 0.115
+    },
+    "q5_dollars_par_mile": {
+      "brut": 9.715,
+      "sans": 9.715,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 54.352,
+      "sans": 54.379,
+      "ecart_pct": 0.05
+    }
+  },
+  {
+    "categorie": "yellow",
+    "mois": "2025-05",
+    "probleme_retire": "zones_264_265",
+    "q1_courses": {
+      "brut": 4591845.0,
+      "sans": 4557074.0,
+      "ecart_pct": -0.757
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 26.413,
+      "sans": 26.425,
+      "ecart_pct": 0.045
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 6.996,
+      "sans": 6.79,
+      "ecart_pct": -2.945
+    },
+    "q4_duree_mediane_min": {
+      "brut": 13.917,
+      "sans": 13.883,
+      "ecart_pct": -0.244
+    },
+    "q5_dollars_par_mile": {
+      "brut": 9.715,
+      "sans": 9.735,
+      "ecart_pct": 0.206
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 54.352,
+      "sans": 54.717,
+      "ecart_pct": 0.672
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2024-05",
+    "probleme_retire": "total_negatif",
+    "q1_courses": {
+      "brut": 20704538.0,
+      "sans": 20704437.0,
+      "ecart_pct": -0.0
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 21.772,
+      "sans": 21.772,
+      "ecart_pct": 0.0
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 4.008,
+      "sans": 4.008,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.85,
+      "sans": 16.85,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.432,
+      "sans": 7.432,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 23.306,
+      "sans": 23.306,
+      "ecart_pct": 0.0
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2024-05",
+    "probleme_retire": "duree_nulle_ou_negative",
+    "q1_courses": {
+      "brut": 20704538.0,
+      "sans": 20704537.0,
+      "ecart_pct": -0.0
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 21.772,
+      "sans": 21.772,
+      "ecart_pct": 0.0
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 4.008,
+      "sans": 4.008,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.85,
+      "sans": 16.85,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.432,
+      "sans": 7.432,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 23.306,
+      "sans": 23.306,
+      "ecart_pct": 0.0
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2024-05",
+    "probleme_retire": "distance_nulle",
+    "q1_courses": {
+      "brut": 20704538.0,
+      "sans": 20702028.0,
+      "ecart_pct": -0.012
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 21.772,
+      "sans": 21.772,
+      "ecart_pct": 0.0
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 4.008,
+      "sans": 4.008,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.85,
+      "sans": 16.85,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.432,
+      "sans": 7.432,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 23.306,
+      "sans": 23.305,
+      "ecart_pct": -0.004
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2024-05",
+    "probleme_retire": "zones_264_265",
+    "q1_courses": {
+      "brut": 20704538.0,
+      "sans": 19831267.0,
+      "ecart_pct": -4.218
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 21.772,
+      "sans": 21.887,
+      "ecart_pct": 0.528
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 4.008,
+      "sans": 3.531,
+      "ecart_pct": -11.901
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.85,
+      "sans": 16.383,
+      "ecart_pct": -2.772
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.432,
+      "sans": 7.534,
+      "ecart_pct": 1.372
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 23.306,
+      "sans": 24.332,
+      "ecart_pct": 4.402
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2025-05",
+    "probleme_retire": "total_negatif",
+    "q1_courses": {
+      "brut": 21091193.0,
+      "sans": 21091032.0,
+      "ecart_pct": -0.001
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 22.106,
+      "sans": 22.106,
+      "ecart_pct": 0.0
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 3.972,
+      "sans": 3.972,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.6,
+      "sans": 16.6,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.598,
+      "sans": 7.598,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 21.556,
+      "sans": 21.556,
+      "ecart_pct": 0.0
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2025-05",
+    "probleme_retire": "duree_nulle_ou_negative",
+    "q1_courses": {
+      "brut": 21091193.0,
+      "sans": 21091188.0,
+      "ecart_pct": -0.0
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 22.106,
+      "sans": 22.106,
+      "ecart_pct": 0.0
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 3.972,
+      "sans": 3.972,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.6,
+      "sans": 16.6,
+      "ecart_pct": 0.0
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.598,
+      "sans": 7.598,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 21.556,
+      "sans": 21.556,
+      "ecart_pct": 0.0
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2025-05",
+    "probleme_retire": "distance_nulle",
+    "q1_courses": {
+      "brut": 21091193.0,
+      "sans": 21088408.0,
+      "ecart_pct": -0.013
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 22.106,
+      "sans": 22.107,
+      "ecart_pct": 0.005
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 3.972,
+      "sans": 3.972,
+      "ecart_pct": 0.0
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.6,
+      "sans": 16.617,
+      "ecart_pct": 0.102
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.598,
+      "sans": 7.598,
+      "ecart_pct": 0.0
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 21.556,
+      "sans": 21.555,
+      "ecart_pct": -0.005
+    }
+  },
+  {
+    "categorie": "hvfhv",
+    "mois": "2025-05",
+    "probleme_retire": "zones_264_265",
+    "q1_courses": {
+      "brut": 21091193.0,
+      "sans": 20117026.0,
+      "ecart_pct": -4.619
+    },
+    "q2_part_16h_19h_pct": {
+      "brut": 22.106,
+      "sans": 22.212,
+      "ecart_pct": 0.48
+    },
+    "q3_part_departs_aeroports_pct": {
+      "brut": 3.972,
+      "sans": 3.429,
+      "ecart_pct": -13.671
+    },
+    "q4_duree_mediane_min": {
+      "brut": 16.6,
+      "sans": 16.1,
+      "ecart_pct": -3.012
+    },
+    "q5_dollars_par_mile": {
+      "brut": 7.598,
+      "sans": 7.721,
+      "ecart_pct": 1.619
+    },
+    "q6_part_vers_peage_pct": {
+      "brut": 21.556,
+      "sans": 22.6,
+      "ecart_pct": 4.843
+    }
+  }
+]

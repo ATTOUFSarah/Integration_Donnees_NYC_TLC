@@ -1,0 +1,74 @@
+{
+  "yellow2024-05": {
+    "groupes": 43202,
+    "paires": 43202,
+    "opposes_centime": 42606,
+    "mph70": 1247,
+    "mph80": 1158,
+    "mph90": 1108,
+    "miles_zero": 49791,
+    "plus_200": 118,
+    "trip_time_renseigne": 0,
+    "ecart_trip_time": null,
+    "ecart_sup_60s": null,
+    "bronx": {
+      "brut_s": 1735.5,
+      "sans_zero_s": 1739.0,
+      "filtre_s": 1740.0
+    }
+  },
+  "yellow2025-05": {
+    "groupes": 69845,
+    "paires": 69845,
+    "opposes_centime": 69281,
+    "mph70": 1367,
+    "mph80": 1268,
+    "mph90": 1210,
+    "miles_zero": 141121,
+    "plus_200": 309,
+    "trip_time_renseigne": 0,
+    "ecart_trip_time": null,
+    "ecart_sup_60s": null,
+    "bronx": {
+      "brut_s": 1243.0,
+      "sans_zero_s": 1243.5,
+      "filtre_s": 1243.5
+    }
+  },
+  "fhvhv2024-05": {
+    "groupes": 14,
+    "paires": 14,
+    "opposes_centime": 0,
+    "mph70": 54,
+    "mph80": 21,
+    "mph90": 7,
+    "miles_zero": 2510,
+    "plus_200": 71,
+    "trip_time_renseigne": 20704538,
+    "ecart_trip_time": 8878,
+    "ecart_sup_60s": 0,
+    "bronx": {
+      "brut_s": 867.0,
+      "sans_zero_s": 867.0,
+      "filtre_s": 867.0
+    }
+  },
+  "fhvhv2025-05": {
+    "groupes": 9,
+    "paires": 9,
+    "opposes_centime": 0,
+    "mph70": 14,
+    "mph80": 7,
+    "mph90": 5,
+    "miles_zero": 2785,
+    "plus_200": 84,
+    "trip_time_renseigne": 21091193,
+    "ecart_trip_time": 3676912,
+    "ecart_sup_60s": 640,
+    "bronx": {
+      "brut_s": 860.0,
+      "sans_zero_s": 860.0,
+      "filtre_s": 860.0
+    }
+  }
+}

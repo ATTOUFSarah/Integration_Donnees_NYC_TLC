@@ -1,0 +1,91 @@
+{
+  "avant": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "lignes": 20704538,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 100.0,
+      "integrite_zones": 95.782,
+      "coherence_tarif": 99.998
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "lignes": 21091193,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 99.999,
+      "integrite_zones": 95.381,
+      "coherence_tarif": 99.998
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "lignes": 3723833,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 98.683,
+      "integrite_zones": 98.96,
+      "coherence_tarif": 70.165
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "lignes": 4591845,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 97.547,
+      "integrite_zones": 99.243,
+      "coherence_tarif": 63.752
+    }
+  ],
+  "apres": [
+    {
+      "categorie": "hvfhv",
+      "annee": 2024,
+      "lignes": 20704437,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 100.0,
+      "integrite_zones": 95.782,
+      "coherence_tarif": 99.999
+    },
+    {
+      "categorie": "hvfhv",
+      "annee": 2025,
+      "lignes": 21091032,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 100.0,
+      "integrite_zones": 95.381,
+      "coherence_tarif": 99.999
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2024,
+      "lignes": 3674766,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 100.0,
+      "integrite_zones": 98.965,
+      "coherence_tarif": 99.81
+    },
+    {
+      "categorie": "yellow",
+      "annee": 2025,
+      "lignes": 4479176,
+      "completude": 100.0,
+      "unicite": 100.0,
+      "validite": 100.0,
+      "integrite_zones": 99.252,
+      "coherence_tarif": 94.877
+    }
+  ],
+  "empreinte": [
+    49949411,
+    "12279046154480731791",
+    "160155797622"
+  ]
+}

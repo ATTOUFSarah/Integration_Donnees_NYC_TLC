@@ -1,0 +1,58 @@
+[
+  {
+    "niveau": "zone x zone x heure",
+    "categorie": "hvfhv",
+    "groupes": 14511452,
+    "groupes_a_risque": 12257451,
+    "pct_courses_a_risque": 47.31
+  },
+  {
+    "niveau": "zone x zone x heure",
+    "categorie": "yellow",
+    "groupes": 3041713,
+    "groupes_a_risque": 2597740,
+    "pct_courses_a_risque": 50.72
+  },
+  {
+    "niveau": "zone x zone x tranche",
+    "categorie": "hvfhv",
+    "groupes": 6386927,
+    "groupes_a_risque": 4421877,
+    "pct_courses_a_risque": 18.33
+  },
+  {
+    "niveau": "zone x zone x tranche",
+    "categorie": "yellow",
+    "groupes": 1456316,
+    "groupes_a_risque": 1062031,
+    "pct_courses_a_risque": 20.83
+  },
+  {
+    "niveau": "zone x zone x jour",
+    "categorie": "hvfhv",
+    "groupes": 2273774,
+    "groupes_a_risque": 1247765,
+    "pct_courses_a_risque": 5.6
+  },
+  {
+    "niveau": "zone x zone x jour",
+    "categorie": "yellow",
+    "groupes": 645783,
+    "groupes_a_risque": 435897,
+    "pct_courses_a_risque": 8.39
+  },
+  {
+    "niveau": "borough x borough x heure",
+    "categorie": "hvfhv",
+    "groupes": 51252,
+    "groupes_a_risque": 7219,
+    "pct_courses_a_risque": 0.04
+  },
+  {
+    "niveau": "borough x borough x heure",
+    "categorie": "yellow",
+    "groupes": 37977,
+    "groupes_a_risque": 13402,
+    "pct_courses_a_risque": 0.31
+  }
+]

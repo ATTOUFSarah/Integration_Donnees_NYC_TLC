@@ -1,0 +1,15 @@
+# Tous les choix modifiables du projet sont ici, jamais en dur dans le code.
+graine: 42
+mois: ["2024-05", "2025-05"]
+url_base: "https://d37ci6vzurychx.cloudfront.net"
+seuils:
+  vitesse_max_mph: 80        # au-dessus : duree/distance signalees
+  distance_max_miles: 200    # au-dessus : distance signalee
+  tolerance_tarif: 0.05      # ecart accepte en dollars
+  k_anonymat: 5              # taille minimale d'un groupe publie
+duckdb:
+  memoire: "3GB"
+ia:
+  taille_entrainement: 100000
+  cas_a_annoter: 300
+  cas_doubles: 50
